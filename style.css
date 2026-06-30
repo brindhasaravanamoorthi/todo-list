@@ -1,0 +1,79 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #e8f7f4;
+}
+
+.main {
+  width: 700px;
+  margin: 70px auto;
+  background-color: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 2px 2px 12px lightgray;
+}
+
+h1 {
+  text-align: center;
+  color: #00897b;
+}
+
+.inputBox {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border: 2px solid #80cbc4;
+  border-radius: 8px;
+}
+
+#add {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  background-color: #00897b;
+  color: white;
+  cursor: pointer;
+}
+
+.card {
+  background-color: #f0fffc;
+  border: 1px solid #b2dfdb;
+  padding: 15px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card p {
+  margin: 0;
+  font-size: 17px;
+}
+
+.btnBox button {
+  color: white;
+  border: none;
+  padding: 7px 11px;
+  margin-left: 6px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.done {
+  background-color: green;
+}
+
+.edit {
+  background-color: blue;
+}
+
+.delete {
+  background-color: red;
+}
